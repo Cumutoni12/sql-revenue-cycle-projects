@@ -1,0 +1,201 @@
+account_id,payer,service_date,charge_amount,payment_amount,balance,credit_balance,age_days,status,denial_reason
+ACCT-1001,Humana,2025-06-29,456.34,296.82,159.52,0.0,526,In collections,Authorization required
+ACCT-1002,Medicare,2025-06-08,1022.99,0.0,1022.99,0.0,547,In collections,Timely filing
+ACCT-1003,Humana,2025-10-18,3711.04,2505.64,1205.4,0.0,415,Paid,
+ACCT-1004,Blue Cross Blue Shield,2025-08-11,1532.71,1075.15,-129.61,129.61,483,Credit balance,
+ACCT-1005,UnitedHealthcare,2025-08-07,6908.81,5466.96,1441.85,0.0,487,Denied,Service not covered
+ACCT-1006,Humana,2025-11-06,7554.98,4808.97,-798.6,798.6,396,Credit balance,
+ACCT-1007,Medicare,2025-07-30,7398.49,5578.72,1819.77,0.0,495,Paid,
+ACCT-1008,Aetna,2025-11-19,2452.57,2064.12,388.45,0.0,383,Paid,
+ACCT-1009,Aetna,2025-07-12,4063.65,3927.22,136.43,0.0,513,Paid,
+ACCT-1010,Medicare,2025-07-29,7029.87,5135.49,-1097.07,1097.07,496,Credit balance,
+ACCT-1011,Humana,2025-08-20,2004.17,1900.17,104.0,0.0,474,Paid,Duplicate claim
+ACCT-1012,Humana,2025-10-22,4696.56,3488.58,1207.98,0.0,411,Credit balance,Duplicate claim
+ACCT-1013,UnitedHealthcare,2025-10-05,1000.0,0.0,-758.52,758.52,428,Credit balance,
+ACCT-1014,Cigna,2025-10-31,774.1,772.75,1.35,0.0,402,In collections,
+ACCT-1015,Medicare,2025-11-22,6195.96,4904.95,1291.01,0.0,380,Credit balance,Authorization required
+ACCT-1016,Aetna,2025-09-25,276.77,241.86,34.91,0.0,438,Paid,
+ACCT-1017,Medicare,2025-11-08,2712.17,2234.93,-918.58,918.58,394,Credit balance,
+ACCT-1018,UnitedHealthcare,2025-06-01,5191.29,3116.54,2074.75,0.0,554,Credit balance,Duplicate claim
+ACCT-1019,UnitedHealthcare,2025-06-21,956.64,555.95,400.69,0.0,534,Paid,Authorization required
+ACCT-1020,UnitedHealthcare,2025-07-13,2436.72,1804.18,-654.07,654.07,512,Credit balance,
+ACCT-1021,Aetna,2025-08-19,3541.69,2543.07,998.62,0.0,475,Denied,Duplicate claim
+ACCT-1022,Medicare,2025-08-26,423.53,345.09,-853.79,853.79,468,Credit balance,Missing information
+ACCT-1023,Medicare,2025-08-24,834.57,0.0,834.57,0.0,470,Paid,
+ACCT-1024,Humana,2025-10-25,5003.75,0.0,5003.75,0.0,408,Denied,Missing information
+ACCT-1025,Humana,2025-09-19,3172.95,2978.53,-789.34,789.34,444,Credit balance,
+ACCT-1026,Medicare,2025-09-12,6257.76,3749.47,-650.5,650.5,451,Credit balance,Duplicate claim
+ACCT-1027,Blue Cross Blue Shield,2025-09-27,2310.9,1731.81,579.09,0.0,436,In collections,Timely filing
+ACCT-1028,UnitedHealthcare,2025-06-04,8244.22,7682.9,-590.48,590.48,551,Credit balance,Authorization required
+ACCT-1029,Medicare,2025-07-13,3376.53,2260.05,1116.48,0.0,512,Denied,Timely filing
+ACCT-1030,Humana,2025-10-21,5710.44,3628.72,-84.3,84.3,412,Credit balance,
+ACCT-1031,Medicare,2025-08-20,721.61,560.17,161.44,0.0,474,Paid,Coding error
+ACCT-1032,Medicare,2025-07-18,815.3,0.0,815.3,0.0,507,Denied,Coding error
+ACCT-1033,Aetna,2025-10-27,5154.78,3807.58,1347.2,0.0,406,In collections,
+ACCT-1034,Blue Cross Blue Shield,2025-07-23,5775.24,3866.68,-779.92,779.92,502,Credit balance,
+ACCT-1035,Medicare,2025-06-03,4030.86,4023.78,-267.59,267.59,552,Credit balance,Service not covered
+ACCT-1036,Medicare,2025-08-02,3298.6,0.0,3298.6,0.0,492,Credit balance,
+ACCT-1037,Humana,2025-10-14,314.54,215.37,99.17,0.0,419,Paid,Missing information
+ACCT-1038,Humana,2025-10-20,1532.45,988.1,544.35,0.0,413,Credit balance,
+ACCT-1039,Blue Cross Blue Shield,2025-06-14,1011.46,682.24,-928.78,928.78,541,Credit balance,
+ACCT-1040,Blue Cross Blue Shield,2025-07-12,6365.15,4725.86,-104.16,104.16,513,Credit balance,
+ACCT-1041,Aetna,2025-10-18,547.23,437.04,110.19,0.0,415,Open,
+ACCT-1042,Medicare,2025-08-31,1983.13,0.0,-939.44,939.44,463,Credit balance,
+ACCT-1043,Cigna,2025-11-06,6433.19,4223.59,-962.87,962.87,396,Credit balance,Authorization required
+ACCT-1044,Medicare,2025-07-16,6326.66,6129.69,196.97,0.0,509,Paid,Medical necessity
+ACCT-1045,Humana,2025-06-28,3405.97,0.0,3405.97,0.0,527,Paid,
+ACCT-1046,Cigna,2025-08-29,2767.82,1805.78,-243.86,243.86,465,Credit balance,
+ACCT-1047,Medicare,2025-08-11,3146.96,2693.12,453.84,0.0,483,Credit balance,
+ACCT-1048,Medicare,2025-08-06,1723.18,1153.6,-529.96,529.96,488,Credit balance,
+ACCT-1049,Blue Cross Blue Shield,2025-09-20,5251.22,3798.41,1452.81,0.0,443,Credit balance,Authorization required
+ACCT-1050,Medicare,2025-10-12,7886.0,6890.34,995.66,0.0,421,Paid,
+ACCT-1051,Medicare,2025-11-18,7846.36,6657.83,-1081.56,1081.56,384,Credit balance,
+ACCT-1052,Humana,2025-09-13,2941.01,2351.3,-802.94,802.94,450,Credit balance,
+ACCT-1053,Humana,2025-07-15,5328.0,4244.13,-354.99,354.99,510,Credit balance,
+ACCT-1054,UnitedHealthcare,2025-11-03,5651.32,4232.68,-575.73,575.73,399,Credit balance,
+ACCT-1055,Humana,2025-07-14,5685.52,4825.5,860.02,0.0,511,Open,
+ACCT-1056,Aetna,2025-11-20,2810.96,1732.42,-1180.96,1180.96,382,Credit balance,
+ACCT-1057,Medicare,2025-09-25,3669.14,2339.06,1330.08,0.0,438,Denied,
+ACCT-1058,Aetna,2025-11-15,5922.88,5550.91,371.97,0.0,387,Denied,Medical necessity
+ACCT-1059,Humana,2025-10-11,4082.54,3930.92,-173.01,173.01,422,Credit balance,
+ACCT-1060,UnitedHealthcare,2025-10-22,5162.48,4910.25,252.23,0.0,411,In collections,
+ACCT-1061,UnitedHealthcare,2025-09-23,7651.97,5843.07,1808.9,0.0,440,Paid,
+ACCT-1062,Blue Cross Blue Shield,2025-10-12,4247.93,0.0,4247.93,0.0,421,Credit balance,Service not covered
+ACCT-1063,Blue Cross Blue Shield,2025-10-17,914.77,0.0,914.77,0.0,416,Paid,
+ACCT-1064,Medicare,2025-09-15,3612.69,2662.91,-512.87,512.87,448,Credit balance,
+ACCT-1065,UnitedHealthcare,2025-11-26,411.14,332.64,78.5,0.0,376,Credit balance,Authorization required
+ACCT-1066,Cigna,2025-10-16,6417.0,5271.33,1145.67,0.0,417,Paid,Authorization required
+ACCT-1067,Medicare,2025-09-08,3023.07,2212.71,-568.86,568.86,455,Credit balance,Coding error
+ACCT-1068,UnitedHealthcare,2025-06-07,7732.16,6559.58,-522.91,522.91,548,Credit balance,
+ACCT-1069,Aetna,2025-06-13,2396.29,1808.28,588.01,0.0,542,Denied,Medical necessity
+ACCT-1070,Cigna,2025-08-04,7138.02,6331.86,-1143.02,1143.02,490,Credit balance,Missing information
+ACCT-1071,Humana,2025-06-11,6472.42,4140.49,-195.57,195.57,544,Credit balance,Timely filing
+ACCT-1072,Medicare,2025-10-23,8069.0,5368.38,2700.62,0.0,410,In collections,
+ACCT-1073,Humana,2025-06-30,6666.78,0.0,6666.78,0.0,525,In collections,Service not covered
+ACCT-1074,UnitedHealthcare,2025-11-21,7741.22,7537.33,-716.64,716.64,381,Credit balance,
+ACCT-1075,Aetna,2025-06-27,6001.84,5149.08,852.76,0.0,528,In collections,
+ACCT-1076,Blue Cross Blue Shield,2025-10-15,3784.12,2942.84,841.28,0.0,418,Denied,
+ACCT-1077,Medicare,2025-09-19,8176.5,7546.24,630.26,0.0,444,Denied,Coding error
+ACCT-1078,Humana,2025-08-09,5331.28,4790.63,540.65,0.0,485,In collections,Medical necessity
+ACCT-1079,Aetna,2025-06-23,2551.16,2264.7,286.46,0.0,532,Denied,
+ACCT-1080,Cigna,2025-08-23,1750.18,0.0,1750.18,0.0,471,Credit balance,Coding error
+ACCT-1081,Humana,2025-08-10,4835.28,3075.12,1760.16,0.0,484,Denied,
+ACCT-1082,Aetna,2025-11-24,4177.77,3140.34,-363.67,363.67,378,Credit balance,
+ACCT-1083,Aetna,2025-08-18,5727.67,4576.77,1150.9,0.0,476,In collections,
+ACCT-1084,Humana,2025-09-25,2485.06,1501.71,-156.67,156.67,438,Credit balance,
+ACCT-1085,Humana,2025-07-18,1830.21,1234.34,595.87,0.0,507,In collections,
+ACCT-1086,Medicare,2025-07-20,2694.03,1848.16,845.87,0.0,505,Paid,Missing information
+ACCT-1087,UnitedHealthcare,2025-08-14,6003.69,0.0,6003.69,0.0,480,Denied,Missing information
+ACCT-1088,UnitedHealthcare,2025-08-12,4122.52,2609.41,-1130.16,1130.16,482,Credit balance,
+ACCT-1089,Medicare,2025-09-11,4306.91,3699.22,-976.2,976.2,452,Credit balance,
+ACCT-1090,Medicare,2025-08-03,1227.23,1009.82,217.41,0.0,491,Paid,
+ACCT-1091,Cigna,2025-09-24,7745.16,6311.04,1434.12,0.0,439,In collections,
+ACCT-1092,UnitedHealthcare,2025-06-26,8067.62,0.0,-797.61,797.61,529,Credit balance,Duplicate claim
+ACCT-1093,UnitedHealthcare,2025-06-20,1541.39,1325.93,215.46,0.0,535,Open,Timely filing
+ACCT-1094,Blue Cross Blue Shield,2025-11-27,7341.76,0.0,7341.76,0.0,375,Credit balance,
+ACCT-1095,Humana,2025-10-29,5704.76,4229.01,1475.75,0.0,404,Paid,
+ACCT-1096,Aetna,2025-06-19,742.01,606.79,135.22,0.0,536,Credit balance,
+ACCT-1097,Cigna,2025-11-24,2758.75,1855.29,903.46,0.0,378,Denied,Missing information
+ACCT-1098,Cigna,2025-08-22,5230.64,0.0,5230.64,0.0,472,In collections,
+ACCT-1099,Medicare,2025-11-20,7026.73,6277.67,-629.97,629.97,382,Credit balance,
+ACCT-1100,Blue Cross Blue Shield,2025-07-17,8474.8,7766.39,708.41,0.0,508,Denied,
+ACCT-1101,Blue Cross Blue Shield,2025-08-22,5778.6,4035.84,1742.76,0.0,472,Credit balance,
+ACCT-1102,Cigna,2025-10-19,552.75,0.0,552.75,0.0,414,Open,
+ACCT-1103,Cigna,2025-10-10,7055.65,0.0,7055.65,0.0,423,Denied,
+ACCT-1104,Aetna,2025-10-11,3234.68,2689.42,545.26,0.0,422,Paid,Duplicate claim
+ACCT-1105,Blue Cross Blue Shield,2025-09-21,7516.98,4231.99,3284.99,0.0,442,Paid,
+ACCT-1106,Blue Cross Blue Shield,2025-10-20,362.81,236.23,126.58,0.0,413,Open,
+ACCT-1107,Medicare,2025-11-13,7115.18,6207.79,907.39,0.0,389,Credit balance,
+ACCT-1108,Cigna,2025-09-29,2260.78,1633.67,627.11,0.0,434,In collections,
+ACCT-1109,Aetna,2025-06-18,2529.04,1863.2,665.84,0.0,537,In collections,Missing information
+ACCT-1110,Blue Cross Blue Shield,2025-08-16,7159.18,6063.63,1095.55,0.0,478,Denied,
+ACCT-1111,Blue Cross Blue Shield,2025-08-25,4803.32,3626.05,1177.27,0.0,469,Paid,
+ACCT-1112,Aetna,2025-10-25,3409.51,2505.47,904.04,0.0,408,Denied,
+ACCT-1113,Cigna,2025-09-07,8404.42,7088.36,-1158.32,1158.32,456,Credit balance,Coding error
+ACCT-1114,Blue Cross Blue Shield,2025-06-26,7462.07,5870.25,1591.82,0.0,529,Paid,
+ACCT-1115,Humana,2025-07-10,867.33,580.47,286.86,0.0,515,Denied,
+ACCT-1116,Blue Cross Blue Shield,2025-11-20,7339.57,5082.63,2256.94,0.0,382,Denied,
+ACCT-1117,Medicare,2025-11-06,814.47,785.49,28.98,0.0,396,Open,
+ACCT-1118,Medicare,2025-11-10,6057.1,0.0,-369.87,369.87,392,Credit balance,Service not covered
+ACCT-1119,Medicare,2025-08-15,3207.32,2116.47,1090.85,0.0,479,Paid,Missing information
+ACCT-1120,UnitedHealthcare,2025-09-06,5362.61,0.0,5362.61,0.0,457,Paid,Timely filing
+ACCT-1121,Blue Cross Blue Shield,2025-09-26,2356.45,0.0,2356.45,0.0,437,Credit balance,
+ACCT-1122,Aetna,2025-06-19,3894.27,3171.52,722.75,0.0,536,Denied,
+ACCT-1123,Cigna,2025-08-17,1893.54,1453.19,440.35,0.0,477,In collections,
+ACCT-1124,Blue Cross Blue Shield,2025-11-27,2685.65,2272.61,413.04,0.0,375,In collections,
+ACCT-1125,Humana,2025-06-13,7762.59,7178.67,583.92,0.0,542,Paid,
+ACCT-1126,Blue Cross Blue Shield,2025-07-27,5502.1,4704.26,797.84,0.0,498,Paid,
+ACCT-1127,Humana,2025-11-13,575.24,325.02,250.22,0.0,389,Paid,Service not covered
+ACCT-1128,Blue Cross Blue Shield,2025-09-15,1699.03,0.0,1699.03,0.0,448,Credit balance,
+ACCT-1129,Blue Cross Blue Shield,2025-07-13,2370.0,1817.39,552.61,0.0,512,Credit balance,
+ACCT-1130,Cigna,2025-06-20,1411.25,1322.43,88.82,0.0,535,Denied,
+ACCT-1131,UnitedHealthcare,2025-09-02,995.0,665.66,-451.77,451.77,461,Credit balance,
+ACCT-1132,Blue Cross Blue Shield,2025-10-28,3393.46,2433.66,959.8,0.0,405,Denied,Coding error
+ACCT-1133,Blue Cross Blue Shield,2025-11-04,2076.28,0.0,2076.28,0.0,398,Credit balance,
+ACCT-1134,Medicare,2025-07-06,624.11,0.0,624.11,0.0,519,Open,Coding error
+ACCT-1135,Aetna,2025-09-08,3992.56,3531.07,461.49,0.0,455,Denied,
+ACCT-1136,Humana,2025-07-10,7554.66,6989.28,565.38,0.0,515,Credit balance,Service not covered
+ACCT-1137,Aetna,2025-09-22,3918.74,0.0,3918.74,0.0,441,Credit balance,
+ACCT-1138,Humana,2025-08-31,749.54,738.82,10.72,0.0,463,Denied,Duplicate claim
+ACCT-1139,Humana,2025-11-11,5176.45,0.0,5176.45,0.0,391,Paid,
+ACCT-1140,UnitedHealthcare,2025-07-23,816.03,524.89,-1045.59,1045.59,502,Credit balance,
+ACCT-1141,Aetna,2025-10-31,273.39,168.16,-312.03,312.03,402,Credit balance,Timely filing
+ACCT-1142,Medicare,2025-07-04,372.6,244.82,127.78,0.0,521,Paid,Duplicate claim
+ACCT-1143,Humana,2025-09-16,4590.21,3508.35,1081.86,0.0,447,In collections,
+ACCT-1144,Cigna,2025-10-07,2077.79,1822.76,255.03,0.0,426,In collections,
+ACCT-1145,Humana,2025-06-08,751.81,549.37,202.44,0.0,547,Denied,
+ACCT-1146,Cigna,2025-06-19,7668.95,4729.83,-754.82,754.82,536,Credit balance,
+ACCT-1147,Humana,2025-08-23,3392.46,2316.05,1076.41,0.0,471,Denied,Timely filing
+ACCT-1148,Medicare,2025-11-15,5620.06,4914.06,-550.09,550.09,387,Credit balance,Service not covered
+ACCT-1149,Cigna,2025-09-11,3681.91,0.0,3681.91,0.0,452,Credit balance,
+ACCT-1150,Aetna,2025-11-23,7864.63,0.0,7864.63,0.0,379,Open,
+ACCT-1151,Humana,2025-09-04,6947.1,5654.31,1292.79,0.0,459,Credit balance,
+ACCT-1152,Cigna,2025-08-30,7457.26,5520.77,1936.49,0.0,464,Open,
+ACCT-1153,UnitedHealthcare,2025-08-19,3151.08,2034.75,1116.33,0.0,475,Paid,
+ACCT-1154,Blue Cross Blue Shield,2025-10-21,3282.38,2653.3,629.08,0.0,412,In collections,
+ACCT-1155,UnitedHealthcare,2025-11-05,5818.56,4794.77,1023.79,0.0,397,Credit balance,Service not covered
+ACCT-1156,Humana,2025-08-19,7852.68,4960.01,-793.95,793.95,475,Credit balance,Timely filing
+ACCT-1157,Humana,2025-06-08,1007.0,724.32,282.68,0.0,547,Paid,
+ACCT-1158,Humana,2025-08-23,6658.89,3916.96,-201.53,201.53,471,Credit balance,
+ACCT-1159,Humana,2025-06-21,2494.85,1917.41,577.44,0.0,534,Credit balance,Coding error
+ACCT-1160,Medicare,2025-08-28,3796.79,3247.47,549.32,0.0,466,Credit balance,Authorization required
+ACCT-1161,UnitedHealthcare,2025-06-15,313.42,202.17,-317.79,317.79,540,Credit balance,
+ACCT-1162,Medicare,2025-10-06,6412.87,0.0,6412.87,0.0,427,Paid,
+ACCT-1163,Humana,2025-08-30,844.62,480.62,-1106.58,1106.58,464,Credit balance,
+ACCT-1164,UnitedHealthcare,2025-09-18,4980.55,3675.46,-39.72,39.72,445,Credit balance,
+ACCT-1165,UnitedHealthcare,2025-09-26,7114.21,4194.95,2919.26,0.0,437,Paid,
+ACCT-1166,Cigna,2025-10-13,898.84,796.02,102.82,0.0,420,Paid,Timely filing
+ACCT-1167,Medicare,2025-10-14,4457.1,3152.15,1304.95,0.0,419,Paid,Duplicate claim
+ACCT-1168,Blue Cross Blue Shield,2025-07-21,1681.37,0.0,1681.37,0.0,504,Open,Medical necessity
+ACCT-1169,Humana,2025-10-05,4077.61,3305.97,771.64,0.0,428,In collections,
+ACCT-1170,UnitedHealthcare,2025-08-22,7380.04,4560.35,-539.02,539.02,472,Credit balance,
+ACCT-1171,Blue Cross Blue Shield,2025-10-30,713.42,492.03,221.39,0.0,403,Open,
+ACCT-1172,Blue Cross Blue Shield,2025-06-20,5568.5,3288.94,2279.56,0.0,535,Denied,
+ACCT-1173,UnitedHealthcare,2025-06-11,3960.3,3339.83,620.47,0.0,544,Denied,
+ACCT-1174,Medicare,2025-09-24,1103.89,777.74,326.15,0.0,439,In collections,
+ACCT-1175,Medicare,2025-08-03,6087.88,4784.04,1303.84,0.0,491,Credit balance,
+ACCT-1176,Blue Cross Blue Shield,2025-09-08,3622.35,2966.88,655.47,0.0,455,Credit balance,Missing information
+ACCT-1177,UnitedHealthcare,2025-11-21,3439.15,3209.43,229.72,0.0,381,In collections,
+ACCT-1178,Blue Cross Blue Shield,2025-06-21,5057.6,0.0,5057.6,0.0,534,Denied,Timely filing
+ACCT-1179,Medicare,2025-08-19,4861.11,3392.15,-847.85,847.85,475,Credit balance,
+ACCT-1180,Humana,2025-10-13,1020.99,795.17,-381.01,381.01,420,Credit balance,
+ACCT-1181,Blue Cross Blue Shield,2025-10-03,1834.04,1136.6,697.44,0.0,430,Open,
+ACCT-1182,UnitedHealthcare,2025-10-13,561.42,502.38,-461.41,461.41,420,Credit balance,Medical necessity
+ACCT-1183,Humana,2025-11-07,6924.61,0.0,6924.61,0.0,395,Denied,
+ACCT-1184,Humana,2025-07-31,8249.11,7329.96,919.15,0.0,494,Paid,
+ACCT-1185,Blue Cross Blue Shield,2025-09-29,7707.79,0.0,7707.79,0.0,434,In collections,
+ACCT-1186,Cigna,2025-08-12,6669.52,4924.76,-251.64,251.64,482,Credit balance,
+ACCT-1187,Blue Cross Blue Shield,2025-06-14,5539.73,4429.25,-1017.38,1017.38,541,Credit balance,
+ACCT-1188,Blue Cross Blue Shield,2025-06-22,6545.71,6266.78,-533.4,533.4,533,Credit balance,
+ACCT-1189,Aetna,2025-09-24,7548.2,5560.79,1987.41,0.0,439,Credit balance,Missing information
+ACCT-1190,Blue Cross Blue Shield,2025-07-28,482.55,447.63,34.92,0.0,497,Paid,Service not covered
+ACCT-1191,Cigna,2025-11-26,7106.66,5408.88,1697.78,0.0,376,Open,Duplicate claim
+ACCT-1192,Aetna,2025-10-19,8006.86,5928.8,2078.06,0.0,414,Paid,
+ACCT-1193,Medicare,2025-08-01,3713.56,2806.34,-1087.6,1087.6,493,Credit balance,
+ACCT-1194,Medicare,2025-11-09,4501.85,0.0,-523.65,523.65,393,Credit balance,
+ACCT-1195,Aetna,2025-10-25,3686.68,2169.71,1516.97,0.0,408,Open,
+ACCT-1196,UnitedHealthcare,2025-10-08,6737.9,3767.5,2970.4,0.0,425,Open,
+ACCT-1197,Blue Cross Blue Shield,2025-08-04,6415.36,3723.49,2691.87,0.0,490,Open,
+ACCT-1198,Humana,2025-08-25,1350.63,948.61,402.02,0.0,469,Denied,
+ACCT-1199,Cigna,2025-11-09,1753.79,0.0,1753.79,0.0,393,Denied,Duplicate claim
+ACCT-1200,Medicare,2025-07-22,7557.77,5211.34,2346.43,0.0,503,In collections,

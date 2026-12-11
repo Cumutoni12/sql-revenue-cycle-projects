@@ -1,0 +1,121 @@
+denial_id,account_id,payer,denial_date,denial_reason,denial_code,denied_amount,appealed
+DEN-2001,ACCT-1010,Medicare,2026-04-08,Service not covered,CO-29,3893.41,Yes
+DEN-2002,ACCT-1168,Blue Cross Blue Shield,2026-06-19,Service not covered,CO-97,3617.11,No
+DEN-2003,ACCT-1103,Cigna,2026-08-14,Authorization required,CO-29,4384.38,No
+DEN-2004,ACCT-1178,Blue Cross Blue Shield,2026-09-12,Service not covered,PR-1,1273.57,Yes
+DEN-2005,ACCT-1187,Blue Cross Blue Shield,2026-08-06,Missing information,CO-50,2750.79,Yes
+DEN-2006,ACCT-1140,UnitedHealthcare,2026-05-31,Service not covered,CO-97,452.3,No
+DEN-2007,ACCT-1079,Aetna,2026-08-17,Coding error,CO-197,1974.91,No
+DEN-2008,ACCT-1090,Medicare,2026-08-17,Missing information,CO-197,3928.16,No
+DEN-2009,ACCT-1158,Humana,2026-08-11,Service not covered,CO-197,4412.12,Yes
+DEN-2010,ACCT-1020,UnitedHealthcare,2026-11-23,Authorization required,CO-29,2357.58,Yes
+DEN-2011,ACCT-1008,Aetna,2026-03-15,Medical necessity,PR-1,3083.59,No
+DEN-2012,ACCT-1009,Aetna,2026-03-06,Missing information,CO-16,3525.47,No
+DEN-2013,ACCT-1093,UnitedHealthcare,2026-07-16,Coding error,CO-97,2762.42,No
+DEN-2014,ACCT-1095,Humana,2026-07-10,Authorization required,CO-97,2625.26,No
+DEN-2015,ACCT-1102,Cigna,2026-06-10,Timely filing,CO-29,1198.29,Yes
+DEN-2016,ACCT-1007,Medicare,2026-04-06,Authorization required,PR-1,1802.74,Yes
+DEN-2017,ACCT-1068,UnitedHealthcare,2026-05-14,Timely filing,CO-50,1044.11,No
+DEN-2018,ACCT-1178,Blue Cross Blue Shield,2026-09-09,Duplicate claim,CO-97,697.21,Yes
+DEN-2019,ACCT-1116,Blue Cross Blue Shield,2026-03-30,Timely filing,CO-50,4487.95,No
+DEN-2020,ACCT-1171,Blue Cross Blue Shield,2026-06-27,Timely filing,CO-97,2519.99,No
+DEN-2021,ACCT-1077,Medicare,2026-03-22,Timely filing,CO-197,4180.23,Yes
+DEN-2022,ACCT-1093,UnitedHealthcare,2026-09-18,Duplicate claim,CO-97,4434.58,Yes
+DEN-2023,ACCT-1061,UnitedHealthcare,2026-09-10,Missing information,CO-29,2537.69,No
+DEN-2024,ACCT-1120,UnitedHealthcare,2026-10-10,Duplicate claim,PR-1,3990.68,Yes
+DEN-2025,ACCT-1080,Cigna,2026-07-23,Timely filing,CO-197,2206.13,No
+DEN-2026,ACCT-1197,Blue Cross Blue Shield,2026-07-29,Medical necessity,PR-1,424.5,No
+DEN-2027,ACCT-1165,UnitedHealthcare,2026-02-07,Authorization required,CO-50,3092.48,No
+DEN-2028,ACCT-1033,Aetna,2026-10-10,Timely filing,PR-1,900.64,Yes
+DEN-2029,ACCT-1111,Blue Cross Blue Shield,2026-09-15,Medical necessity,CO-97,3758.12,Yes
+DEN-2030,ACCT-1078,Humana,2026-03-26,Duplicate claim,CO-29,4212.85,Yes
+DEN-2031,ACCT-1089,Medicare,2026-09-23,Service not covered,CO-97,1202.66,No
+DEN-2032,ACCT-1033,Aetna,2026-11-17,Service not covered,PR-1,2447.3,Yes
+DEN-2033,ACCT-1152,Cigna,2026-10-25,Duplicate claim,CO-16,2998.42,No
+DEN-2034,ACCT-1145,Humana,2026-01-22,Medical necessity,CO-97,457.38,No
+DEN-2035,ACCT-1167,Medicare,2026-04-18,Medical necessity,PR-1,1932.98,Yes
+DEN-2036,ACCT-1128,Blue Cross Blue Shield,2026-11-18,Coding error,CO-29,2924.39,No
+DEN-2037,ACCT-1124,Blue Cross Blue Shield,2026-05-06,Medical necessity,CO-197,1886.81,No
+DEN-2038,ACCT-1019,UnitedHealthcare,2026-01-31,Duplicate claim,CO-50,1928.74,No
+DEN-2039,ACCT-1053,Humana,2026-06-24,Coding error,CO-16,1475.36,No
+DEN-2040,ACCT-1188,Blue Cross Blue Shield,2026-06-26,Authorization required,CO-16,3446.93,Yes
+DEN-2041,ACCT-1082,Aetna,2026-05-04,Authorization required,CO-97,1276.88,Yes
+DEN-2042,ACCT-1037,Humana,2026-02-19,Missing information,CO-29,4259.69,No
+DEN-2043,ACCT-1064,Medicare,2026-03-23,Medical necessity,CO-29,4208.51,No
+DEN-2044,ACCT-1049,Blue Cross Blue Shield,2026-03-23,Authorization required,PR-1,2153.99,No
+DEN-2045,ACCT-1128,Blue Cross Blue Shield,2026-01-12,Missing information,CO-50,2323.96,Yes
+DEN-2046,ACCT-1056,Aetna,2026-10-26,Service not covered,CO-97,322.38,No
+DEN-2047,ACCT-1153,UnitedHealthcare,2026-08-29,Service not covered,PR-1,135.98,Yes
+DEN-2048,ACCT-1111,Blue Cross Blue Shield,2026-03-10,Service not covered,CO-197,1709.42,No
+DEN-2049,ACCT-1094,Blue Cross Blue Shield,2026-01-24,Authorization required,CO-97,2609.24,Yes
+DEN-2050,ACCT-1093,UnitedHealthcare,2026-10-11,Service not covered,CO-97,1799.93,No
+DEN-2051,ACCT-1196,UnitedHealthcare,2026-10-09,Service not covered,PR-1,3093.75,Yes
+DEN-2052,ACCT-1033,Aetna,2026-02-19,Authorization required,CO-29,3597.55,No
+DEN-2053,ACCT-1143,Humana,2026-07-07,Medical necessity,CO-16,975.85,No
+DEN-2054,ACCT-1129,Blue Cross Blue Shield,2026-01-21,Missing information,CO-97,702.96,No
+DEN-2055,ACCT-1122,Aetna,2026-09-23,Authorization required,CO-16,2767.55,Yes
+DEN-2056,ACCT-1084,Humana,2026-11-10,Service not covered,CO-16,1829.0,No
+DEN-2057,ACCT-1152,Cigna,2026-06-22,Coding error,PR-1,2442.3,No
+DEN-2058,ACCT-1122,Aetna,2026-01-09,Service not covered,CO-29,3064.75,No
+DEN-2059,ACCT-1150,Aetna,2026-06-07,Medical necessity,CO-197,3937.24,Yes
+DEN-2060,ACCT-1153,UnitedHealthcare,2026-08-31,Service not covered,CO-197,3544.78,Yes
+DEN-2061,ACCT-1185,Blue Cross Blue Shield,2026-01-27,Coding error,CO-50,850.25,No
+DEN-2062,ACCT-1038,Humana,2026-05-05,Missing information,PR-1,4272.1,Yes
+DEN-2063,ACCT-1049,Blue Cross Blue Shield,2026-01-10,Authorization required,CO-29,1942.63,No
+DEN-2064,ACCT-1177,UnitedHealthcare,2026-04-15,Authorization required,PR-1,3509.88,No
+DEN-2065,ACCT-1189,Aetna,2026-02-01,Timely filing,CO-16,2382.21,No
+DEN-2066,ACCT-1170,UnitedHealthcare,2026-09-02,Coding error,CO-50,1480.51,Yes
+DEN-2067,ACCT-1118,Medicare,2026-09-30,Service not covered,PR-1,1658.86,No
+DEN-2068,ACCT-1157,Humana,2026-09-05,Duplicate claim,CO-16,1327.63,No
+DEN-2069,ACCT-1058,Aetna,2026-06-02,Medical necessity,CO-29,3201.56,No
+DEN-2070,ACCT-1082,Aetna,2026-09-03,Service not covered,PR-1,4208.28,No
+DEN-2071,ACCT-1074,UnitedHealthcare,2026-03-04,Coding error,CO-197,2490.04,No
+DEN-2072,ACCT-1089,Medicare,2026-03-16,Service not covered,CO-97,1365.57,Yes
+DEN-2073,ACCT-1089,Medicare,2026-08-15,Timely filing,CO-29,3388.29,Yes
+DEN-2074,ACCT-1052,Humana,2026-10-03,Service not covered,PR-1,3163.15,Yes
+DEN-2075,ACCT-1028,UnitedHealthcare,2026-11-12,Timely filing,PR-1,1152.84,Yes
+DEN-2076,ACCT-1172,Blue Cross Blue Shield,2026-09-29,Duplicate claim,CO-197,1124.48,Yes
+DEN-2077,ACCT-1106,Blue Cross Blue Shield,2026-06-19,Timely filing,CO-50,542.4,Yes
+DEN-2078,ACCT-1002,Medicare,2026-10-09,Duplicate claim,CO-50,2972.73,No
+DEN-2079,ACCT-1123,Cigna,2026-04-13,Medical necessity,CO-29,1513.14,Yes
+DEN-2080,ACCT-1197,Blue Cross Blue Shield,2026-02-15,Timely filing,PR-1,1121.77,Yes
+DEN-2081,ACCT-1045,Humana,2026-08-02,Medical necessity,CO-16,4209.26,Yes
+DEN-2082,ACCT-1102,Cigna,2026-09-11,Duplicate claim,CO-197,4333.38,No
+DEN-2083,ACCT-1010,Medicare,2026-01-05,Service not covered,PR-1,2752.25,No
+DEN-2084,ACCT-1073,Humana,2026-08-21,Timely filing,PR-1,2407.0,Yes
+DEN-2085,ACCT-1130,Cigna,2026-08-28,Service not covered,CO-16,3658.78,No
+DEN-2086,ACCT-1042,Medicare,2026-08-23,Timely filing,CO-29,3261.83,Yes
+DEN-2087,ACCT-1189,Aetna,2026-06-22,Medical necessity,CO-29,2598.24,Yes
+DEN-2088,ACCT-1045,Humana,2026-11-09,Medical necessity,CO-197,4046.99,No
+DEN-2089,ACCT-1132,Blue Cross Blue Shield,2026-06-17,Missing information,CO-50,3044.73,Yes
+DEN-2090,ACCT-1036,Medicare,2026-09-02,Service not covered,CO-16,130.05,No
+DEN-2091,ACCT-1061,UnitedHealthcare,2026-08-17,Medical necessity,CO-29,4297.75,No
+DEN-2092,ACCT-1150,Aetna,2026-10-21,Missing information,CO-29,2976.21,Yes
+DEN-2093,ACCT-1016,Aetna,2026-03-02,Authorization required,CO-29,802.75,No
+DEN-2094,ACCT-1177,UnitedHealthcare,2026-03-02,Timely filing,CO-29,1717.19,Yes
+DEN-2095,ACCT-1057,Medicare,2026-03-10,Authorization required,CO-16,2101.91,No
+DEN-2096,ACCT-1107,Medicare,2026-10-09,Authorization required,PR-1,3628.78,Yes
+DEN-2097,ACCT-1196,UnitedHealthcare,2026-05-07,Timely filing,PR-1,3941.79,Yes
+DEN-2098,ACCT-1135,Aetna,2026-08-17,Coding error,CO-197,1691.85,Yes
+DEN-2099,ACCT-1016,Aetna,2026-10-08,Coding error,CO-16,2619.89,Yes
+DEN-2100,ACCT-1043,Cigna,2026-06-17,Medical necessity,PR-1,2044.1,Yes
+DEN-2101,ACCT-1184,Humana,2026-10-26,Authorization required,CO-97,4055.11,No
+DEN-2102,ACCT-1015,Medicare,2026-08-21,Duplicate claim,PR-1,1927.87,Yes
+DEN-2103,ACCT-1144,Cigna,2026-08-25,Timely filing,CO-29,3282.43,No
+DEN-2104,ACCT-1066,Cigna,2026-01-02,Timely filing,CO-16,2644.57,Yes
+DEN-2105,ACCT-1109,Aetna,2026-06-26,Timely filing,CO-97,2481.12,Yes
+DEN-2106,ACCT-1018,UnitedHealthcare,2026-08-30,Missing information,CO-29,1899.01,Yes
+DEN-2107,ACCT-1197,Blue Cross Blue Shield,2026-11-25,Timely filing,CO-197,4340.64,No
+DEN-2108,ACCT-1098,Cigna,2026-08-18,Medical necessity,CO-50,1752.84,Yes
+DEN-2109,ACCT-1168,Blue Cross Blue Shield,2026-06-28,Missing information,CO-16,4468.53,No
+DEN-2110,ACCT-1136,Humana,2026-03-07,Timely filing,CO-16,3773.22,Yes
+DEN-2111,ACCT-1077,Medicare,2026-08-26,Timely filing,CO-197,2495.56,No
+DEN-2112,ACCT-1059,Humana,2026-05-07,Authorization required,CO-29,782.53,Yes
+DEN-2113,ACCT-1186,Cigna,2026-02-27,Missing information,CO-197,1944.66,Yes
+DEN-2114,ACCT-1062,Blue Cross Blue Shield,2026-04-16,Missing information,CO-97,2713.35,No
+DEN-2115,ACCT-1154,Blue Cross Blue Shield,2026-01-25,Duplicate claim,CO-197,294.64,No
+DEN-2116,ACCT-1060,UnitedHealthcare,2026-10-04,Duplicate claim,CO-97,716.6,No
+DEN-2117,ACCT-1060,UnitedHealthcare,2026-10-22,Service not covered,PR-1,2730.84,No
+DEN-2118,ACCT-1061,UnitedHealthcare,2026-06-04,Duplicate claim,CO-197,2393.5,No
+DEN-2119,ACCT-1077,Medicare,2026-05-21,Missing information,PR-1,4273.49,Yes
+DEN-2120,ACCT-1161,UnitedHealthcare,2026-08-07,Coding error,CO-50,306.29,No
